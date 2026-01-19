@@ -1,8 +1,11 @@
-
+import Prime from './prime'
 
 function App() {
   return (
+   <>
+   <Prime />
    <h1>diet coke aur react</h1>
+   </>
   );
 }
 

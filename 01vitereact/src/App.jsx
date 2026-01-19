@@ -1,8 +1,13 @@
+import Redbull from "./redbull"
 
 function App() {
 
   return (
-    <h1>Diet Coke aur React | Neel Kamal</h1>
+    <>
+    <Redbull />
+    <h1>redbull gives you wiings</h1>
+    <p>test para</p>
+    </>
   )
 }
 
